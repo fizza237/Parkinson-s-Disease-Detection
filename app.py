@@ -260,7 +260,7 @@ fell to 0.674.
 - A cold, tiredness or a different "ahhh" can change the result.
 
 ##### Privacy
-Audio is processed in this computer's memory and is never saved by the app.
+Audio is processed in the server's memory and is never saved by the app.
 
 ##### Data
 Iyer et al., *Voice Samples for Patients with Parkinson's Disease and Healthy Controls*,
